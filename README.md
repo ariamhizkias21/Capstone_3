@@ -126,6 +126,8 @@ Key preparation steps included:
 
 • README. md - Project overview and documentation.
 
+• gitattributes - Git file-handing configuration. 
+
 ## Video DEmonstration
 
 10-Minute Power BI Project Demo:
