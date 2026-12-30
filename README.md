@@ -132,6 +132,8 @@ Key preparation steps included:
 
 10-Minute Power BI Project Demo:
 
+https://drive.google.com/file/d/19-WJzE1wQtemI_fhRbz-bZbYkaXnBIOa/view?usp=drivesdk
+
 The demonstration covers the dashboard pages, visual interactions, data preparation, analysis process, challenges, and key findings.
 
 ## Conclusion
