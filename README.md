@@ -1,10 +1,10 @@
 # Capstone_3
 
-## EmporiUm East Region Sales Analysis
+### EmporiUm East Region Sales Analysis
 
-## Region: East Region
-## States: New York and Connecticut
-## Analysis Period: 2022-2025
+### Region: East Region
+### States: New York and Connecticut
+### Analysis Period: 2022-2025
 
 ## Project Overview
 
