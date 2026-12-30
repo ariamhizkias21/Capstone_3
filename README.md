@@ -25,7 +25,7 @@ The goal is identify sales trends, compare state performance, understand product
 
 • Present key business insights through interactive Power BI dashboards.
 
-## Tools and Technologies
+## Tools Used
 
 • Microsoft Power BI Desktop
 
