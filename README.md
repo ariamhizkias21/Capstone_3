@@ -128,7 +128,7 @@ Key preparation steps included:
 
 • gitattributes - Git file-handing configuration. 
 
-## Video DEmonstration
+## Video Demonstration
 
 10-Minute Power BI Project Demo:
 
